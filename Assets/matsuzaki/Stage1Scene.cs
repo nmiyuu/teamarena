@@ -1,8 +1,9 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Stage1Scene : MonoBehaviour
 {
-    void Start()
+    public void ClickStage1()
     {
         string[] stages =
         {
@@ -13,10 +14,10 @@ public class Stage1Scene : MonoBehaviour
             "stage‚P|‚T",
             "stage‚P|‚U"
         };
-    }
 
-    void Update()
-    {
-        
+        int RandomIndex = Random.Range(0, stages.Length);
+
+
+        SceneManager.LoadScene(stages[RandomIndex]);
     }
 }
