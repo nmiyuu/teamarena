@@ -2263,6 +2263,66 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 814041747}
   m_CullTransparentMesh: 1
+--- !u!1 &816137242
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 816137244}
+  - component: {fileID: 816137243}
+  m_Layer: 0
+  m_Name: TrapManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &816137243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816137242}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c50dbb257943c444cb75f263e2c93bbb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrapDisplay
+  traps:
+  - {fileID: 910938579}
+  - {fileID: 1569342901}
+  - {fileID: 512263349}
+  - {fileID: 225243979}
+  - {fileID: 1711383906}
+  - {fileID: 1004471234}
+  - {fileID: 1610187202}
+  - {fileID: 1881367717}
+  - {fileID: 1582328441}
+  - {fileID: 522156964}
+  - {fileID: 1019377405}
+  - {fileID: 1461659726}
+  - {fileID: 963578914}
+  - {fileID: 2031832229}
+  TrapCount: 6
+--- !u!4 &816137244
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 816137242}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.15862, y: -0.28538, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &910938579
 GameObject:
   m_ObjectHideFlags: 0
@@ -6001,3 +6061,4 @@ SceneRoots:
   - {fileID: 959677940}
   - {fileID: 1796616814}
   - {fileID: 1956897443}
+  - {fileID: 816137244}
