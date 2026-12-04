@@ -418,7 +418,7 @@ GameObject:
   - component: {fileID: 828191842}
   - component: {fileID: 828191841}
   - component: {fileID: 828191840}
-  - component: {fileID: 828191839}
+  - component: {fileID: 828191843}
   m_Layer: 5
   m_Name: Button2
   m_TagString: Untagged
@@ -446,18 +446,6 @@ RectTransform:
   m_AnchoredPosition: {x: -459.06, y: -201.99}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &828191839
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 828191837}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d3820fb0566ad54687f8a04afc97503, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Button2
 --- !u!114 &828191840
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -502,9 +490,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 828191839}
-        m_TargetAssemblyTypeName: Button2, Assembly-CSharp
-        m_MethodName: ClickStartButton2
+      - m_Target: {fileID: 828191843}
+        m_TargetAssemblyTypeName: Stage2Scene, Assembly-CSharp
+        m_MethodName: ClickStage2
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -552,6 +540,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 828191837}
   m_CullTransparentMesh: 1
+--- !u!114 &828191843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 828191837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d9dd7e6f61ed6428a4d0bc3bdb9a33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Stage2Scene
 --- !u!1 &964317459
 GameObject:
   m_ObjectHideFlags: 0
