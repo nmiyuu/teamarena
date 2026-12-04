@@ -5244,7 +5244,8 @@ MonoBehaviour:
   player: {fileID: 1753344817}
   timer: {fileID: 150652273}
   Answer:
-  - "\u7B54\u3048"
+  - "\u30EF\u30CB"
+  - "\u308F\u306B"
 --- !u!1 &1035497506
 GameObject:
   m_ObjectHideFlags: 0
@@ -5596,7 +5597,7 @@ MonoBehaviour:
   - {fileID: 1005759399}
   - {fileID: 178383666}
   - {fileID: 912133057}
-  TrapCount: 7
+  TrapCount: 9
 --- !u!4 &1181936224
 Transform:
   m_ObjectHideFlags: 0
@@ -6882,8 +6883,8 @@ Transform:
   m_GameObject: {fileID: 1490425170}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 4.52, y: -0.83, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -3.02, y: 0.31, z: 0}
+  m_LocalScale: {x: 1, y: 0.9245, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 667971134}
@@ -7322,7 +7323,7 @@ Transform:
   m_GameObject: {fileID: 1648125127}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.24, y: -3.61, z: 0}
+  m_LocalPosition: {x: -1.1, y: -2.45, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
