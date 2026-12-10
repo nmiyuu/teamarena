@@ -404,6 +404,7 @@ GameObject:
   - component: {fileID: 96712608}
   - component: {fileID: 96712609}
   - component: {fileID: 96712610}
+  - component: {fileID: 96712611}
   m_Layer: 0
   m_Name: "\u7F601_0 (1)"
   m_TagString: Untagged
@@ -531,6 +532,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.57, y: 0.64}
   m_EdgeRadius: 0
+--- !u!114 &96712611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 96712607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &97244199
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,6 +555,7 @@ GameObject:
   - component: {fileID: 97244201}
   - component: {fileID: 97244200}
   - component: {fileID: 97244202}
+  - component: {fileID: 97244203}
   m_Layer: 0
   m_Name: "\u7F60\uFF12_0"
   m_TagString: Untagged
@@ -669,6 +683,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.47}
   m_EdgeRadius: 0
+--- !u!114 &97244203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 97244199}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &98846482
 GameObject:
   m_ObjectHideFlags: 0
@@ -877,7 +903,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u6BD2\u304C\u3042\u308B\u30EA\u30F3\u30B4\u306F\u4F55\u8272\uFF1F"
+  m_text: "5\u5339\u306E\u306C\u3044\u3050\u308B\u307F\u304C\u4E26\u3093\u3067\u3044\u308B\u3002\n\u305D\u306E\u3046\u30611\u5339\u3060\u3051\u304C\u3001\u5B9D\u7BB1\u3092\u958B\u3051\u308B\u305F\u3081\u306E\u9375\u3092\u6301\u3063\u3066\u3044\u308B\u3002\n\u9375\u3092\u6301\u3063\u3066\u3044\u308B\u306C\u3044\u3050\u308B\u307F\u306B\u3064\u3044\u3066\u3001\u672C\u5F53\u306E\u3053\u3068\u3092\u8A00\u3063\u3066\u3044\u308B\u306E\u306F5\u5339\u306E\u3046\u30611\u5339\u3060\u3051\u3060\u3068\u3044\u3046\u3002\n5\u5339\u306E\u767A\u8A00\u3092\u3059\u3079\u3066\u78BA\u8A8D\u3057\u3001\u9375\u3092\u6301\u3063\u3066\u3044\u308B\u306C\u3044\u3050\u308B\u307F\u3092\u7279\u5B9A\u305B\u3088\u3002"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 0b441c2d919a03f44b692d6e3cda07c0, type: 2}
   m_sharedMaterial: {fileID: -5933088930778184297, guid: 0b441c2d919a03f44b692d6e3cda07c0, type: 2}
@@ -1443,6 +1469,7 @@ GameObject:
   - component: {fileID: 243174582}
   - component: {fileID: 243174583}
   - component: {fileID: 243174584}
+  - component: {fileID: 243174585}
   m_Layer: 0
   m_Name: "\u7F603_0 (1)"
   m_TagString: Untagged
@@ -1570,6 +1597,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.61, y: 0.36}
   m_EdgeRadius: 0
+--- !u!114 &243174585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 243174581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &304083530
 GameObject:
   m_ObjectHideFlags: 0
@@ -1695,6 +1734,7 @@ GameObject:
   - component: {fileID: 351611423}
   - component: {fileID: 351611424}
   - component: {fileID: 351611425}
+  - component: {fileID: 351611426}
   m_Layer: 0
   m_Name: "\u7F60\uFF12_0 (1)"
   m_TagString: Untagged
@@ -1822,6 +1862,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.47}
   m_EdgeRadius: 0
+--- !u!114 &351611426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 351611422}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &376657048
 GameObject:
   m_ObjectHideFlags: 0
@@ -2082,6 +2134,7 @@ GameObject:
   - component: {fileID: 381344690}
   - component: {fileID: 381344691}
   - component: {fileID: 381344692}
+  - component: {fileID: 381344693}
   m_Layer: 0
   m_Name: "\u7F603_0"
   m_TagString: Untagged
@@ -2209,6 +2262,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.61, y: 0.36}
   m_EdgeRadius: 0
+--- !u!114 &381344693
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 381344689}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &386826117
 GameObject:
   m_ObjectHideFlags: 0
@@ -3775,7 +3840,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &745820899
 Transform:
   m_ObjectHideFlags: 0
@@ -4173,6 +4238,7 @@ GameObject:
   - component: {fileID: 945543396}
   - component: {fileID: 945543397}
   - component: {fileID: 945543398}
+  - component: {fileID: 945543399}
   m_Layer: 0
   m_Name: "\u7F60\uFF12_0 (2)"
   m_TagString: Untagged
@@ -4300,6 +4366,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.47}
   m_EdgeRadius: 0
+--- !u!114 &945543399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 945543395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &959677935
 GameObject:
   m_ObjectHideFlags: 0
@@ -5343,6 +5421,7 @@ GameObject:
   - component: {fileID: 1133320921}
   - component: {fileID: 1133320922}
   - component: {fileID: 1133320923}
+  - component: {fileID: 1133320924}
   m_Layer: 0
   m_Name: "\u7F60\uFF12_0"
   m_TagString: Untagged
@@ -5470,6 +5549,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.48, y: 0.47}
   m_EdgeRadius: 0
+--- !u!114 &1133320924
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1133320920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &1145031132
 GameObject:
   m_ObjectHideFlags: 0
@@ -6260,6 +6351,7 @@ GameObject:
   - component: {fileID: 1414663267}
   - component: {fileID: 1414663268}
   - component: {fileID: 1414663269}
+  - component: {fileID: 1414663270}
   m_Layer: 0
   m_Name: "\u7F601_0"
   m_TagString: Untagged
@@ -6387,6 +6479,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.57, y: 0.64}
   m_EdgeRadius: 0
+--- !u!114 &1414663270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414663266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &1466616026
 GameObject:
   m_ObjectHideFlags: 0
@@ -6603,6 +6707,7 @@ GameObject:
   - component: {fileID: 1497509619}
   - component: {fileID: 1497509620}
   - component: {fileID: 1497509621}
+  - component: {fileID: 1497509622}
   m_Layer: 0
   m_Name: "\u7F601_0"
   m_TagString: Untagged
@@ -6730,6 +6835,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.57, y: 0.64}
   m_EdgeRadius: 0
+--- !u!114 &1497509622
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1497509618}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &1533799978
 GameObject:
   m_ObjectHideFlags: 0
@@ -8059,6 +8176,7 @@ GameObject:
   - component: {fileID: 1815635902}
   - component: {fileID: 1815635903}
   - component: {fileID: 1815635904}
+  - component: {fileID: 1815635905}
   m_Layer: 0
   m_Name: "\u7F603_0"
   m_TagString: Untagged
@@ -8186,6 +8304,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.61, y: 0.36}
   m_EdgeRadius: 0
+--- !u!114 &1815635905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1815635901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1 &1868333664
 GameObject:
   m_ObjectHideFlags: 0
@@ -9709,6 +9839,7 @@ GameObject:
   - component: {fileID: 2132969451}
   - component: {fileID: 2132969452}
   - component: {fileID: 2132969453}
+  - component: {fileID: 2132969454}
   m_Layer: 0
   m_Name: "\u7F603_0 (2)"
   m_TagString: Untagged
@@ -9836,6 +9967,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.61, y: 0.36}
   m_EdgeRadius: 0
+--- !u!114 &2132969454
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2132969450}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7c90a634f8e601448bceea74f8a5be3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Trap
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
