@@ -3388,20 +3388,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TrapDisplay
   traps:
   - {fileID: 317573746}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 2025979491}
+  - {fileID: 892207475}
+  - {fileID: 603828825}
+  - {fileID: 2124446434}
+  - {fileID: 83442558}
+  - {fileID: 806672951}
+  - {fileID: 901584824}
+  - {fileID: 1576332001}
+  - {fileID: 1080985317}
+  - {fileID: 903221071}
+  - {fileID: 236771248}
+  - {fileID: 2015142778}
+  - {fileID: 266289730}
+  - {fileID: 322242708}
   TrapCount: 7
 --- !u!1 &603828825
 GameObject:
@@ -5479,7 +5479,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 40
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5191255858816938255, guid: 89531cbb8bd53ab4b9444183577df709, type: 3}
+  m_Sprite: {fileID: -2954829913300870419, guid: 7d1be02975286d1419143949f374c464, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5498,8 +5498,8 @@ Transform:
   m_GameObject: {fileID: 919267295}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.6, y: -1.11, z: 0}
-  m_LocalScale: {x: 0.1612, y: 0.1782, z: 1}
+  m_LocalPosition: {x: -3.4526, y: -0.7689, z: 0}
+  m_LocalScale: {x: 1.4766753, y: 1.3965466, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -5565,17 +5565,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.10702753, y: -0.04835844}
+  m_Offset: {x: -0.00036986917, y: -0.0041804984}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 3.91, y: 4.44}
+    oldSize: {x: 0.33, y: 0.56}
     newSize: {x: 3.91, y: 4.44}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2.297845, y: 3.0508504}
+  m_Size: {x: 0.16421677, y: 0.3412658}
   m_EdgeRadius: 0
 --- !u!1 &950631099
 GameObject:
