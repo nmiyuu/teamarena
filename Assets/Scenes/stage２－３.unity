@@ -8627,7 +8627,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "\u30BF\u30A4\u30C8\u30EB\u3078"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 0}
+  m_fontAsset: {fileID: 11400000, guid: 0b441c2d919a03f44b692d6e3cda07c0, type: 2}
   m_sharedMaterial: {fileID: -399993294909517927, guid: 5e30169c86524614c9e86eac54a11e1d, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
