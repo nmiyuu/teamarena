@@ -7034,7 +7034,7 @@ MonoBehaviour:
   answerInput: {fileID: 2104664303}
   interactable: {fileID: 1431987380}
   clearGroup: {fileID: 466406845}
-  player: {fileID: 0}
+  player: {fileID: 209259742}
   timer: {fileID: 209286757}
   Answer:
   - "\u9ED2"
@@ -7453,7 +7453,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Interactable
   mondaiGroup: {fileID: 113468029}
-  player: {fileID: 0}
+  player: {fileID: 209259742}
   trap: {fileID: 317573746}
 --- !u!1 &1436125754
 GameObject:
