@@ -703,8 +703,8 @@ Transform:
   m_GameObject: {fileID: 98846482}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -2.2061, y: -0.8601, z: 0}
-  m_LocalScale: {x: 1.4749842, y: 1.906009, z: 1}
+  m_LocalPosition: {x: -2.34, y: -1.05, z: 0}
+  m_LocalScale: {x: 1.2499017, y: 1.6094339, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1533799979}
@@ -1770,7 +1770,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -82.1, y: 42}
+  m_AnchoredPosition: {x: -82.100006, y: 42}
   m_SizeDelta: {x: 1241.4, y: 259.8}
   m_Pivot: {x: 0.50000006, y: 0.5}
 --- !u!114 &333460437
@@ -4392,7 +4392,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -104.9, y: 46.2}
+  m_AnchoredPosition: {x: -104.899994, y: 46.2}
   m_SizeDelta: {x: 1270.2, y: 298.3}
   m_Pivot: {x: 0.50000006, y: 0.5}
 --- !u!114 &916121509
@@ -4812,7 +4812,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.33, y: 0.56}
+  m_Size: {x: 0.27, y: 0.5}
   m_EdgeRadius: 0
 --- !u!114 &959677938
 MonoBehaviour:
@@ -4895,7 +4895,7 @@ Transform:
   m_GameObject: {fileID: 959677935}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.0076893964, w: 0.99997044}
-  m_LocalPosition: {x: -2.52, y: -1.55, z: 0}
+  m_LocalPosition: {x: -1.85, y: -2.15, z: 0}
   m_LocalScale: {x: 1.9744459, y: 2.055495, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -6878,7 +6878,7 @@ Transform:
   m_GameObject: {fileID: 1414663266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.48, y: -0.92, z: 0}
+  m_LocalPosition: {x: -0.24, y: -0.8, z: 0}
   m_LocalScale: {x: 1.1393, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -7758,7 +7758,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -17.6, y: -13.6}
+  m_AnchoredPosition: {x: -17.599998, y: -13.599998}
   m_SizeDelta: {x: 1198.8, y: 233.3}
   m_Pivot: {x: 0.50000006, y: 0.5}
 --- !u!114 &1728499225
