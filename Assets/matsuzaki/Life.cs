@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using System.Collections;
 
 public class Life : MonoBehaviour
 {
@@ -16,6 +17,10 @@ public class Life : MonoBehaviour
     Rigidbody2D playerRb;
     //タイマー
     public Timer timer;
+
+    //SE
+    public AudioSource audioSource;
+    public AudioClip damageSE;
 
     void Start()
     {
@@ -53,6 +58,13 @@ public class Life : MonoBehaviour
         if (life > 0)
         {
             life--;
+
+
         }
+    }
+
+    public void Flash()
+    {
+
     }
 }
